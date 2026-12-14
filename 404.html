@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hbpJ+j1tHC1KAM1//s61qmhTLTI2nUz09f+IWE7wHi0=' 'sha256-wZK/16js5a4udL5TirhO9S1NpriJQa3PJU4+AVMKgW0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: https://xbrdbpyhznbtqdrmgvfp.supabase.co; object-src 'none'; base-uri 'none'; form-action 'self'" />
+    <meta name="referrer" content="same-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ROBI: English and IELTS</title>
+    <meta name="description" content="Learn English from A1 to C2 and prepare for IELTS, one sentence at a time." />
+    <meta name="theme-color" content="#1B2F9E" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/app.webmanifest" />
+    <link rel="apple-touch-icon" href="/icon-full.png" />
+    <meta name="apple-mobile-web-app-title" content="ROBI" />
+    <script>
+      try { var r = document.documentElement, l = localStorage.getItem('sayso:look'), t = localStorage.getItem('sayso:theme'), m = { sky: 'light', white: 'light', night: 'dark', peach: 'light', ember: 'dark', neon: 'dark', violet: 'dark', forest: 'dark', berry: 'dark' };
+        if (l && m[l]) { r.dataset.theme = m[l]; if (!/^(sky|night)$/.test(l)) r.dataset.palette = l; } else if (t) r.dataset.theme = t; } catch (e) {}
+      try { var d = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); document.querySelector('meta[name=color-scheme]').content = d === 'dark' ? 'dark' : 'only light'; } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-DRkAa5EM.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DlkT2qCm.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="boot-help" hidden style="box-sizing:border-box;width:calc(100% - 32px);max-width:520px;margin:12vh auto;padding:24px;font:17px/1.5 system-ui,sans-serif;color:#101a3f;background:#fff;border-radius:20px"></div>
+    <script>
+      /* If the app cannot start (an old browser, a blocked or broken download), say what to do instead of showing an empty page. */
+      (function () {
+        var root = document.getElementById('root'), box = document.getElementById('boot-help'), shown = false;
+        var lang = (navigator.language || '').slice(0, 2), T = {
+          ru: ['ROBI не открылся', 'Проверьте интернет и нажмите «Обновить».', 'Обновите браузер Chrome или Safari в магазине приложений.', 'Если открыли ссылку из Telegram или Instagram, нажмите ⋮ и выберите «Открыть в браузере».', 'Обновить'],
+          uz: ['ROBI ochilmadi', 'Internetni tekshiring va «Yangilash»ni bosing.', 'Chrome yoki Safari brauzerini doʻkondan yangilang.', 'Havolani Telegram yoki Instagramdan ochgan boʻlsangiz, ⋮ ni bosing va «Brauzerda ochish»ni tanlang.', 'Yangilash'],
+          en: ['ROBI did not open', 'Check the internet and press Reload.', 'Update Chrome or Safari in the app store.', 'If you opened the link in Telegram or Instagram, press ⋮ and choose Open in browser.', 'Reload']
+        }, t = T[lang] || T.ru;
+        function show() {
+          if (shown || root.firstChild) return;
+          shown = true;
+          var h = document.createElement('h1'); h.textContent = t[0]; h.style.cssText = 'font-size:24px;margin:0 0 12px';
+          var ol = document.createElement('ol'); ol.style.cssText = 'list-style:decimal;padding-left:22px;margin:0 0 20px'; for (var i = 1; i < 4; i++) { var li = document.createElement('li'); li.textContent = t[i]; li.style.marginBottom = '8px'; ol.appendChild(li); }
+          var b = document.createElement('button'); b.textContent = t[4]; b.style.cssText = 'font:inherit;font-weight:700;padding:12px 28px;border:0;border-radius:99px;background:#2448d8;color:#fff';
+          b.addEventListener('click', function () { location.reload(); });
+          box.appendChild(h); box.appendChild(ol); box.appendChild(b); box.hidden = false;
+        }
+        window.addEventListener('error', function (e) { var s = e && e.target; if ((s && s.tagName === 'SCRIPT') || String(e && e.filename).indexOf('/assets/') >= 0) setTimeout(show, 1500); }, true);
+        setTimeout(show, 15000);
+        var watch = setInterval(function () { if (root.firstChild) { box.hidden = true; clearInterval(watch); } }, 1000);
+      })();
+    </script>
+  </body>
+</html>
